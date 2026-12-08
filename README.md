@@ -1,7 +1,7 @@
 # Toggl 2.0 for Raycast
 
 > [!NOTE]
-> I've tried to use Toggl via Raycast, but the [official extension](https://www.raycast.com/franzwilhelm/toggl-track) was developed for Toggl Track, now legacy-ish version of Toggl. This extension is built for the Toggl 2.0 (aka Toggl Focus). It includes data region selection (US|EU). I've built it because the Toggl UX can be cumbersome at times — and a lot of the time, I just want to quickly start/stop some timer via keyboard shortcuts and continue my work. Hope this helps anyone looking for this as well. (Disclaimer: vibe coded with claude).
+> I've tried to use Toggl via Raycast, but the [official extension](https://www.raycast.com/franzwilhelm/toggl-track) was developed for Toggl Track, now legacy-ish version of Toggl. This extension is built for the Toggl 2.0 (aka Toggl Focus). It includes data region selection (US|EU). I've built it because the Toggl UX can be cumbersome at times — and a lot of the time, I just want to quickly start/stop some timer via keyboard shortcuts and continue my work. Hope this helps anyone looking for this as well.
 
 Start, view and stop timers in Toggl 2.0 (Focus), with the running timer in the macOS menu bar. Works with both EU and US data regions.
 
