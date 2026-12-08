@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Raycast build output and generated types
+dist/
+raycast-env.d.ts
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Environment and secrets
+.env
+.env.*
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Python caches from scripts/
+__pycache__/
+*.pyc
+
+# Third-party reference images (licensed, not for redistribution)
+examples/

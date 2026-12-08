@@ -1,0 +1,89 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "toggl-focus",
+  "title": "Toggl 2.0",
+  "description": "Start, view and stop Toggl 2.0 (Focus) timers, with the running timer in the menu bar. Supports EU and US data regions.",
+  "icon": "extension-icon.png",
+  "author": "awinecki",
+  "categories": [
+    "Productivity"
+  ],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "start-stop-timer",
+      "title": "Start/Stop Timer",
+      "subtitle": "Toggl 2.0",
+      "description": "See the running timer and stop it, resume a recent one, or start a new one (Write report @project #tag).",
+      "mode": "view"
+    },
+    {
+      "name": "stop-timer",
+      "title": "Quick Stop Timer",
+      "subtitle": "Toggl 2.0",
+      "description": "Stop the running Toggl timer.",
+      "mode": "no-view"
+    },
+    {
+      "name": "menu-bar",
+      "title": "Menu Bar Timer",
+      "subtitle": "Toggl 2.0",
+      "description": "Show the running Toggl timer in the menu bar.",
+      "mode": "menu-bar",
+      "interval": "1m"
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "title": "API Key",
+      "description": "Your Toggl 2.0 API key (toggl_sk_...). Create one in Toggl Profile settings.",
+      "type": "password",
+      "required": true
+    },
+    {
+      "name": "region",
+      "title": "Data Region",
+      "description": "Where your Toggl account data is hosted.",
+      "type": "dropdown",
+      "required": false,
+      "default": "eu",
+      "data": [
+        {
+          "title": "EU (focus.eu.toggl.com)",
+          "value": "eu"
+        },
+        {
+          "title": "US / Global (focus.toggl.com)",
+          "value": "us"
+        }
+      ]
+    },
+    {
+      "name": "syncMinutes",
+      "title": "Menu Bar Sync (minutes)",
+      "description": "How often the menu bar asks Toggl for the running timer. The free plan allows 30 API requests an hour, so keep this at 10 or more.",
+      "type": "textfield",
+      "required": false,
+      "default": "10"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^2.15.1",
+    "@raycast/utils": "^2.3.3"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^2.2.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "eslint": "^9.0.0",
+    "prettier": "^3.0.0",
+    "typescript": "^5.6.0"
+  },
+  "scripts": {
+    "build": "ray build",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint"
+  }
+}
