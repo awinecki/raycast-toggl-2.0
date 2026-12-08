@@ -22,6 +22,8 @@ Start, view and stop timers in Toggl 2.0 (Focus), with the running timer in the 
 2. Paste it into the extension's preferences and choose a data region (the default is EU).
 3. Enable **Menu Bar Timer**.
 
+To show the menu bar icon only while a timer runs, turn off **Show menu bar icon when idle** in the extension settings.
+
 ## API quota
 
 The free plan allows 30 requests an hour, and running out returns HTTP 402. To stay under it:
@@ -34,3 +36,11 @@ The free plan allows 30 requests an hour, and running out returns HTTP 402. To s
 - Timers started or stopped somewhere else show up at the next sync, or right away if you click "Sync with Toggl Now".
 
 API docs: https://engineering.toggl.com/docs/focus/
+
+## Releasing
+
+Versions follow [Semantic Versioning](https://semver.org) and are listed in [CHANGELOG.md](CHANGELOG.md), in the format the Raycast Store expects: newest first, one `## [Title] - date` heading per release, with the version at the start of the title.
+
+1. Add a heading at the top of `CHANGELOG.md`, such as `## [1.2.0 - Short Summary] - {PR_MERGE_DATE}`, with the changes below it. When the release goes to the Raycast Store, `{PR_MERGE_DATE}` is replaced by the date the Store merges it. For a GitHub-only release, write today's date instead.
+2. Commit, then run `npm version <patch|minor|major>`. It bumps `package.json`, commits, and tags `vX.Y.Z`.
+3. Push with tags: `git push --follow-tags`.

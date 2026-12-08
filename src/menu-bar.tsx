@@ -62,6 +62,10 @@ export default function Command() {
   const recent = uniqueEntries(data?.recent ?? [], entry).slice(0, MAX_RECENT);
   const projectById = new Map((data?.projects ?? []).map((p) => [p.id, p]));
 
+  // Idle and the user hid the idle icon: remove the item from the menu bar. Keep rendering
+  // while loading so Raycast keeps the command alive until we know the state.
+  if (!entry && !isLoading && !getPreferenceValues<Preferences>().showWhenIdle) return null;
+
   return (
     <MenuBarExtra
       isLoading={isLoading}

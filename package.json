@@ -1,6 +1,7 @@
 {
   "$schema": "https://www.raycast.com/schemas/extension.json",
   "name": "toggl-focus",
+  "version": "1.1.0",
   "title": "Toggl 2.0",
   "description": "Start, view and stop Toggl 2.0 (Focus) timers, with the running timer in the menu bar. Supports EU and US data regions.",
   "icon": "extension-icon.png",
@@ -66,6 +67,15 @@
       "type": "textfield",
       "required": false,
       "default": "10"
+    },
+    {
+      "name": "showWhenIdle",
+      "title": "Menu Bar",
+      "label": "Show menu bar icon when idle",
+      "description": "Keep the hourglass in the menu bar when no timer is running. Turn off to show it only while a timer runs.",
+      "type": "checkbox",
+      "required": false,
+      "default": true
     }
   ],
   "dependencies": {
